@@ -2,7 +2,7 @@
 
 **Modern technology, for every business.**
 
-We build websites, hosting, and IT solutions for small businesses. Bilingual EN+KO. Based in Toronto, Canada.
+We build websites, hosting, and IT solutions for small businesses. Bilingual EN+KO.
 
 Most projects ship in 4–7 days. Fixed-price proposals back in 48 hours. You own everything we build — domain, code, hosting — from day one.
 
